@@ -1,3 +1,5 @@
+
+
 [![Github All Releases](https://img.shields.io/github/downloads/xRoier/SCP-1162-EXILED/total?color=blueviolet&style=for-the-badge)]()
 # SCP-1162-EXILED
 
@@ -9,6 +11,8 @@ If you drop an item inside the "cage"/room of Scp-173 you will get another one.
 scp1162:
 # Is the plugin enabled?
   is_enabled: true
+  # Should debug messages be displayed?
+  debug: false
   # Use Hints instead of Broadcast?
   use_hints: true
   # Change the message that displays when you drop an item through SCP-1162.
