@@ -27,9 +27,7 @@ namespace SCP1162
                 var newItemType = _plugin.Config.Chances[Random.Range(0, _plugin.Config.Chances.Count)];
                 var eventArgs = new UsingScp1162EventArgs(ev.Player, newItemType, oldItem);
                 Scp1162Event.OnUsingScp1162(eventArgs);
-                var newItem = Item.Create(eventArgs.ItemAfter);
-                ev.Player.AddItem(newItem);
-                ev.Player.DropItem(newItem);
+                ItemSpawner.SpawnItem((ushort)eventArgs.ItemAfter, ev.Player.Position, Quaternion.identity, 1f, 1);
             }
         }
     }
